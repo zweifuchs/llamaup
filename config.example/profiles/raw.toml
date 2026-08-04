@@ -1,0 +1,5 @@
+[profiles.raw-jinja.raw]
+flags = ["--jinja"]
+
+[profiles.raw-reasoning-off.raw]
+flags = ["--reasoning", "off"]

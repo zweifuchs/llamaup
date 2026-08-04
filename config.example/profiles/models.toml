@@ -1,0 +1,8 @@
+[profiles.model-example.model]
+path = "/srv/llama.cpp/models/example-model.gguf"
+
+[profiles.mmproj-example.model]
+mmproj = "/srv/llama.cpp/models/example-mmproj.gguf"
+
+[profiles.no-mmproj.model]
+mmproj = ""

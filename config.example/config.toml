@@ -1,0 +1,31 @@
+[local]
+host_alias = "llama-host"
+
+[remote]
+app_dir = "/srv/llama.cpp"
+server = "/srv/llama.cpp/build/bin/llama-server"
+tmux_session = "llama"
+tmux_window = "server"
+shutdown_timeout = 5
+wait_timeout = 40
+
+[server]
+# This exposes llama-server on the remote machine's network interfaces.
+# Use a firewall, a trusted network, or change this to "127.0.0.1".
+host = "0.0.0.0"
+port = 8080
+
+[gpu]
+ngl = "all"
+split_mode = "none"
+flash_attention = "on"
+
+[runtime]
+parallel_slots = 1
+cont_batching = true
+batch = 2048
+ubatch = 512
+mlock = true
+
+[defaults]
+profile = "example"

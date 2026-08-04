@@ -1,0 +1,21 @@
+[gpus.gpu0]
+label = "First CUDA GPU"
+cuda_visible_devices = "0"
+ngl = "all"
+split_mode = "none"
+tensor_split = ""
+flash_attention = "on"
+tmux_session = "llama"
+tmux_window = "gpu0"
+port = 8080
+
+[gpus.dual]
+label = "Two CUDA GPUs"
+cuda_visible_devices = "0,1"
+ngl = "all"
+split_mode = "layer"
+tensor_split = "1,1"
+flash_attention = "on"
+tmux_session = "llama"
+tmux_window = "dual"
+port = 8080

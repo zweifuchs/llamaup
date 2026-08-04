@@ -1,0 +1,8 @@
+[remote]
+host = "llama-host"
+dir = "/srv/llama.cpp/models"
+
+# Add one or more downloads:
+# [[files]]
+# name = "example-model.gguf"
+# url = "https://example.invalid/example-model.gguf"

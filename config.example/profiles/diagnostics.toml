@@ -1,0 +1,16 @@
+[profiles.diagnose-basic.diagnostics]
+metrics = true
+slots = true
+
+[profiles.diagnose-logs.diagnostics]
+log_timestamps = true
+log_prefix = true
+log_verbosity = 3
+
+[profiles.diagnose-full.diagnostics]
+metrics = true
+slots = true
+log_timestamps = true
+log_prefix = true
+log_verbosity = 4
+perf = true

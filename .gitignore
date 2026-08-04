@@ -1,0 +1,19 @@
+__pycache__/
+.hermes/
+bak/
+output.txt
+models/
+config/
+config.local/
+*.pyc
+
+# Personal operations notes. These remain in the local workspace but are not
+# part of the public proof-of-work repository.
+/AGENTS.md
+/OPERATOR.md
+/ROADMAP.md
+/SETTINGS_REVIEW.md
+/docs/AGENTS.implementation.md
+/docs/model-inventory.md
+/docs/model-rejections.md
+/docs/model-tests.md

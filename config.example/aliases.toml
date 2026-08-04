@@ -1,0 +1,3 @@
+[aliases]
+example = ["model-example", "gpu-single", "ctx-8k", "kv-q8", "no-mmproj", "fit-off", "sampling-default"]
+vision-example = ["model-example", "gpu-single", "ctx-8k", "kv-q8", "mmproj-example", "fit-off", "sampling-default"]

@@ -1,0 +1,31 @@
+[profiles.gpu-single.gpu]
+ngl = "all"
+split_mode = "none"
+tensor_split = ""
+flash_attention = "on"
+
+[profiles.gpu-single.local]
+cuda_visible_devices = "0"
+
+[profiles.gpu-single.remote]
+tmux_session = "llama"
+tmux_window = "gpu0"
+
+[profiles.gpu-single.server]
+port = 8080
+
+[profiles.gpu-dual.gpu]
+ngl = "all"
+split_mode = "layer"
+tensor_split = "1,1"
+flash_attention = "on"
+
+[profiles.gpu-dual.local]
+cuda_visible_devices = "0,1"
+
+[profiles.gpu-dual.remote]
+tmux_session = "llama"
+tmux_window = "dual"
+
+[profiles.gpu-dual.server]
+port = 8080

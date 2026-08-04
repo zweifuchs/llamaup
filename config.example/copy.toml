@@ -1,0 +1,6 @@
+[local]
+dir = "models"
+
+[remote]
+host = "llama-host"
+dir = "/srv/llama.cpp/models"

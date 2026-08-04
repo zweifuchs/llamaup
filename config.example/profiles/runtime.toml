@@ -1,0 +1,29 @@
+[profiles.ctx-8k]
+runtime.ctx = 8192
+
+[profiles.ctx-16k]
+runtime.ctx = 16384
+
+[profiles.ctx-32k]
+runtime.ctx = 32768
+
+[profiles.batch-conservative]
+runtime.batch = 512
+runtime.ubatch = 128
+
+[profiles.batch-interactive]
+runtime.batch = 4096
+runtime.ubatch = 512
+
+[profiles.fit-off]
+runtime.fit = "off"
+
+[profiles.fit-balanced]
+runtime.fit = "on"
+runtime.fitt = "1024,768"
+
+[profiles.cache-ram-0]
+runtime.cache_ram = 0
+
+[profiles.cache-ram-2g]
+runtime.cache_ram = 2048
